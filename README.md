@@ -39,3 +39,7 @@ No external fonts, JavaScript frameworks, analytics, trackers, or third-party de
 ## Custom-domain note
 
 GitHub currently recommends configuring both the apex domain and the `www` subdomain for HTTPS-secured Pages sites. If `preachievementframework.com` is the custom domain in Pages and both DNS variants are configured correctly, GitHub can redirect the `www` variant to the apex domain. Domain verification is also recommended to reduce takeover risk.
+
+## Visual identity
+
+The six-form PAF logo is `assets/paf-logo.svg`; `assets/favicon.svg` uses the same emblem. Brand colors are navy `#142C46`, gold `#C99A3B`, and ivory `#FAF7F0`. Dark gold `#88631F` provides readable text accents on light backgrounds. The wordmark uses the site’s system sans-serif stack.
